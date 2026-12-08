@@ -1,0 +1,407 @@
+
+
+================================================================================
+MLP | FOLD 06 | TREINO COM_RUIDO
+================================================================================
+Treino: BD
+Validação: A
+Teste: C
+Device: cpu
+Arquitetura: 63 -> 256 -> 256 -> 27
+Batch size: 32 frames
+Máximo de épocas: 1000
+Patience: 100
+Min delta: NÃO
+Critério do checkpoint: menor loss de validação
+Learning rate: 0.001
+Seed: 42
+
+CARREGANDO TREINO
+Pessoa B: 258 vídeos
+AVISO: sem deslocamento confiável, vídeo ignorado: B/Jacarta/pessoa2video10-10
+Pessoa D: 259 vídeos
+AVISO: sem deslocamento confiável, vídeo ignorado: D/Camila/pessoa4video1-03
+AVISO: sem deslocamento confiável, vídeo ignorado: D/Camila/pessoa4video3-03
+AVISO: sem deslocamento confiável, vídeo ignorado: D/Vancouver/pessoa4video1-22
+Vídeos carregados: 513
+Frames utilizados: 71438
+Alinhamento absoluto: 0 vídeos
+Alinhamento relativo: 0 vídeos
+Alinhamento por deslocamento estimado: 513 vídeos
+Labels sem vetor: 205
+Vetores sem label: 21002
+
+
+============================================================
+DISTRIBUIÇÃO DO TREINO
+============================================================
+A: 9137
+B: 1897
+C: 963
+D: 1353
+E: 2806
+F: 342
+G: 1287
+H: 783
+I: 4072
+J: 306
+K: 547
+L: 3250
+M: 1602
+N: 2302
+O: 3247
+P: 548
+Q: 626
+R: 3016
+S: 687
+T: 1792
+U: 2827
+V: 409
+W: 475
+X: 591
+Y: 871
+Z: 1524
+*: 24178
+
+CARREGANDO VALIDAÇÃO
+Pessoa A: 253 vídeos
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Amanda/pessoa1video10-01
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Amanda/pessoa1video6-01
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Amanda/pessoa1video7-01
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Fernando/pessoa1video9-06
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Luxemburgo/pessoa1video9-12
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Oslo/pessoa1video2-15
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Portugal/pessoa1video9-16
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Qatar/pessoa1video7-17
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Raphael/pessoa1video7-18
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Samuel/pessoa1video5-19
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Tokyo/pessoa1video6-20
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Tokyo/pessoa1video7-20
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Yuri/pessoa1video1-25
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Zimbabwe/pessoa1video3-26
+AVISO: sem deslocamento confiável, vídeo ignorado: A/Zimbabwe/pessoa1video8-26
+Vídeos carregados: 238
+Frames utilizados: 40826
+Alinhamento absoluto: 0 vídeos
+Alinhamento relativo: 0 vídeos
+Alinhamento por deslocamento estimado: 238 vídeos
+Labels sem vetor: 532
+Vetores sem label: 6092
+
+
+============================================================
+PESOS DAS CLASSES
+============================================================
+A: 0.3488 (n=9137)
+B: 0.7655 (n=1897)
+C: 1.0744 (n=963)
+D: 0.9065 (n=1353)
+E: 0.6294 (n=2806)
+F: 1.8029 (n=342)
+G: 0.9294 (n=1287)
+H: 1.1916 (n=783)
+I: 0.5225 (n=4072)
+J: 1.9061 (n=306)
+K: 1.4256 (n=547)
+L: 0.5849 (n=3250)
+M: 0.8330 (n=1602)
+N: 0.6949 (n=2302)
+O: 0.5851 (n=3247)
+P: 1.4243 (n=548)
+Q: 1.3326 (n=626)
+R: 0.6071 (n=3016)
+S: 1.2721 (n=687)
+T: 0.7876 (n=1792)
+U: 0.6271 (n=2827)
+V: 1.6487 (n=409)
+W: 1.5299 (n=475)
+X: 1.3715 (n=591)
+Y: 1.1298 (n=871)
+Z: 0.8541 (n=1524)
+*: 0.2144 (n=24178)
+
+Parâmetros treináveis: 89,115
+
+
+================================================================================
+INICIANDO TREINAMENTO
+================================================================================
+
+Época 001/1000 | Loss treino: 1.1851 | Loss val: 1.0059 | Acc treino: 57.75% | Acc val: 58.39% | Sem melhora: 0/100 | Tempo: 3.55s <-- MELHOR
+Época 002/1000 | Loss treino: 0.6246 | Loss val: 0.9546 | Acc treino: 69.08% | Acc val: 60.04% | Sem melhora: 0/100 | Tempo: 3.49s <-- MELHOR
+Época 003/1000 | Loss treino: 0.5354 | Loss val: 0.8924 | Acc treino: 71.88% | Acc val: 64.23% | Sem melhora: 0/100 | Tempo: 3.51s <-- MELHOR
+Época 004/1000 | Loss treino: 0.4828 | Loss val: 0.9060 | Acc treino: 73.78% | Acc val: 63.60% | Sem melhora: 1/100 | Tempo: 3.59s
+Época 005/1000 | Loss treino: 0.4425 | Loss val: 0.9789 | Acc treino: 75.42% | Acc val: 63.36% | Sem melhora: 2/100 | Tempo: 3.53s
+Época 006/1000 | Loss treino: 0.4124 | Loss val: 0.8415 | Acc treino: 76.45% | Acc val: 66.46% | Sem melhora: 0/100 | Tempo: 3.49s <-- MELHOR
+Época 007/1000 | Loss treino: 0.3864 | Loss val: 0.9175 | Acc treino: 77.39% | Acc val: 66.11% | Sem melhora: 1/100 | Tempo: 3.49s
+Época 008/1000 | Loss treino: 0.3649 | Loss val: 0.9115 | Acc treino: 78.01% | Acc val: 65.50% | Sem melhora: 2/100 | Tempo: 3.48s
+Época 009/1000 | Loss treino: 0.3495 | Loss val: 0.8337 | Acc treino: 78.62% | Acc val: 68.76% | Sem melhora: 0/100 | Tempo: 3.48s <-- MELHOR
+Época 010/1000 | Loss treino: 0.3341 | Loss val: 1.0411 | Acc treino: 79.46% | Acc val: 62.49% | Sem melhora: 1/100 | Tempo: 3.52s
+Época 011/1000 | Loss treino: 0.3237 | Loss val: 0.9613 | Acc treino: 79.87% | Acc val: 66.62% | Sem melhora: 2/100 | Tempo: 3.51s
+Época 012/1000 | Loss treino: 0.3110 | Loss val: 0.8933 | Acc treino: 80.32% | Acc val: 68.05% | Sem melhora: 3/100 | Tempo: 3.49s
+Época 013/1000 | Loss treino: 0.3035 | Loss val: 0.8987 | Acc treino: 80.72% | Acc val: 68.37% | Sem melhora: 4/100 | Tempo: 3.44s
+Época 014/1000 | Loss treino: 0.2956 | Loss val: 1.0028 | Acc treino: 80.94% | Acc val: 67.27% | Sem melhora: 5/100 | Tempo: 3.49s
+Época 015/1000 | Loss treino: 0.2896 | Loss val: 0.8911 | Acc treino: 81.19% | Acc val: 69.23% | Sem melhora: 6/100 | Tempo: 3.53s
+Época 016/1000 | Loss treino: 0.2815 | Loss val: 1.0033 | Acc treino: 81.57% | Acc val: 66.30% | Sem melhora: 7/100 | Tempo: 3.43s
+Época 017/1000 | Loss treino: 0.2773 | Loss val: 1.0656 | Acc treino: 81.89% | Acc val: 67.65% | Sem melhora: 8/100 | Tempo: 3.55s
+Época 018/1000 | Loss treino: 0.2735 | Loss val: 0.9369 | Acc treino: 82.07% | Acc val: 68.07% | Sem melhora: 9/100 | Tempo: 3.48s
+Época 019/1000 | Loss treino: 0.2690 | Loss val: 1.0280 | Acc treino: 82.12% | Acc val: 67.01% | Sem melhora: 10/100 | Tempo: 3.50s
+Época 020/1000 | Loss treino: 0.2649 | Loss val: 0.9957 | Acc treino: 82.44% | Acc val: 67.02% | Sem melhora: 11/100 | Tempo: 3.52s
+Época 021/1000 | Loss treino: 0.2601 | Loss val: 1.1262 | Acc treino: 82.66% | Acc val: 66.46% | Sem melhora: 12/100 | Tempo: 3.50s
+Época 022/1000 | Loss treino: 0.2586 | Loss val: 0.9609 | Acc treino: 82.68% | Acc val: 69.65% | Sem melhora: 13/100 | Tempo: 3.48s
+Época 023/1000 | Loss treino: 0.2538 | Loss val: 0.9326 | Acc treino: 83.04% | Acc val: 69.86% | Sem melhora: 14/100 | Tempo: 3.49s
+Época 024/1000 | Loss treino: 0.2496 | Loss val: 0.9730 | Acc treino: 83.09% | Acc val: 68.50% | Sem melhora: 15/100 | Tempo: 3.62s
+Época 025/1000 | Loss treino: 0.2487 | Loss val: 1.0674 | Acc treino: 83.13% | Acc val: 69.06% | Sem melhora: 16/100 | Tempo: 3.55s
+Época 026/1000 | Loss treino: 0.2450 | Loss val: 0.9605 | Acc treino: 83.30% | Acc val: 69.08% | Sem melhora: 17/100 | Tempo: 3.52s
+Época 027/1000 | Loss treino: 0.2419 | Loss val: 0.9835 | Acc treino: 83.44% | Acc val: 70.23% | Sem melhora: 18/100 | Tempo: 3.55s
+Época 028/1000 | Loss treino: 0.2381 | Loss val: 1.0630 | Acc treino: 83.64% | Acc val: 67.68% | Sem melhora: 19/100 | Tempo: 3.66s
+Época 029/1000 | Loss treino: 0.2357 | Loss val: 0.9958 | Acc treino: 83.83% | Acc val: 68.86% | Sem melhora: 20/100 | Tempo: 3.62s
+Época 030/1000 | Loss treino: 0.2347 | Loss val: 1.0822 | Acc treino: 83.94% | Acc val: 68.06% | Sem melhora: 21/100 | Tempo: 3.82s
+Época 031/1000 | Loss treino: 0.2314 | Loss val: 0.9591 | Acc treino: 84.04% | Acc val: 70.06% | Sem melhora: 22/100 | Tempo: 3.59s
+Época 032/1000 | Loss treino: 0.2296 | Loss val: 1.0021 | Acc treino: 84.24% | Acc val: 68.52% | Sem melhora: 23/100 | Tempo: 3.78s
+Época 033/1000 | Loss treino: 0.2268 | Loss val: 0.9706 | Acc treino: 84.27% | Acc val: 70.37% | Sem melhora: 24/100 | Tempo: 3.62s
+Época 034/1000 | Loss treino: 0.2244 | Loss val: 1.0901 | Acc treino: 84.46% | Acc val: 67.93% | Sem melhora: 25/100 | Tempo: 3.67s
+Época 035/1000 | Loss treino: 0.2226 | Loss val: 1.0292 | Acc treino: 84.51% | Acc val: 69.76% | Sem melhora: 26/100 | Tempo: 3.71s
+Época 036/1000 | Loss treino: 0.2206 | Loss val: 1.1196 | Acc treino: 84.64% | Acc val: 67.29% | Sem melhora: 27/100 | Tempo: 3.77s
+Época 037/1000 | Loss treino: 0.2189 | Loss val: 1.1111 | Acc treino: 84.69% | Acc val: 67.80% | Sem melhora: 28/100 | Tempo: 3.61s
+Época 038/1000 | Loss treino: 0.2173 | Loss val: 1.0814 | Acc treino: 84.93% | Acc val: 68.18% | Sem melhora: 29/100 | Tempo: 3.65s
+Época 039/1000 | Loss treino: 0.2157 | Loss val: 1.2434 | Acc treino: 85.02% | Acc val: 65.69% | Sem melhora: 30/100 | Tempo: 3.68s
+Época 040/1000 | Loss treino: 0.2131 | Loss val: 1.0806 | Acc treino: 85.12% | Acc val: 68.88% | Sem melhora: 31/100 | Tempo: 3.65s
+Época 041/1000 | Loss treino: 0.2122 | Loss val: 1.1606 | Acc treino: 85.03% | Acc val: 67.94% | Sem melhora: 32/100 | Tempo: 3.69s
+Época 042/1000 | Loss treino: 0.2100 | Loss val: 1.2046 | Acc treino: 85.27% | Acc val: 66.54% | Sem melhora: 33/100 | Tempo: 3.72s
+Época 043/1000 | Loss treino: 0.2084 | Loss val: 1.0782 | Acc treino: 85.40% | Acc val: 68.09% | Sem melhora: 34/100 | Tempo: 3.67s
+Época 044/1000 | Loss treino: 0.2076 | Loss val: 1.1348 | Acc treino: 85.42% | Acc val: 68.46% | Sem melhora: 35/100 | Tempo: 3.78s
+Época 045/1000 | Loss treino: 0.2070 | Loss val: 1.0982 | Acc treino: 85.36% | Acc val: 69.21% | Sem melhora: 36/100 | Tempo: 3.63s
+Época 046/1000 | Loss treino: 0.2041 | Loss val: 1.0947 | Acc treino: 85.57% | Acc val: 68.02% | Sem melhora: 37/100 | Tempo: 3.67s
+Época 047/1000 | Loss treino: 0.2044 | Loss val: 1.1057 | Acc treino: 85.60% | Acc val: 69.86% | Sem melhora: 38/100 | Tempo: 3.74s
+Época 048/1000 | Loss treino: 0.2023 | Loss val: 1.1365 | Acc treino: 85.65% | Acc val: 69.92% | Sem melhora: 39/100 | Tempo: 3.67s
+Época 049/1000 | Loss treino: 0.2014 | Loss val: 1.1655 | Acc treino: 85.81% | Acc val: 67.27% | Sem melhora: 40/100 | Tempo: 3.80s
+Época 050/1000 | Loss treino: 0.1999 | Loss val: 1.1648 | Acc treino: 85.88% | Acc val: 68.45% | Sem melhora: 41/100 | Tempo: 3.61s
+Época 051/1000 | Loss treino: 0.1986 | Loss val: 1.1110 | Acc treino: 85.93% | Acc val: 68.33% | Sem melhora: 42/100 | Tempo: 3.74s
+Época 052/1000 | Loss treino: 0.1973 | Loss val: 1.0233 | Acc treino: 86.03% | Acc val: 70.66% | Sem melhora: 43/100 | Tempo: 3.68s
+Época 053/1000 | Loss treino: 0.1960 | Loss val: 1.1679 | Acc treino: 86.19% | Acc val: 68.57% | Sem melhora: 44/100 | Tempo: 3.65s
+Época 054/1000 | Loss treino: 0.1953 | Loss val: 1.0503 | Acc treino: 86.16% | Acc val: 70.93% | Sem melhora: 45/100 | Tempo: 3.73s
+Época 055/1000 | Loss treino: 0.1946 | Loss val: 1.1012 | Acc treino: 86.27% | Acc val: 69.18% | Sem melhora: 46/100 | Tempo: 3.77s
+Época 056/1000 | Loss treino: 0.1931 | Loss val: 1.1567 | Acc treino: 86.22% | Acc val: 68.62% | Sem melhora: 47/100 | Tempo: 3.64s
+Época 057/1000 | Loss treino: 0.1918 | Loss val: 1.1750 | Acc treino: 86.28% | Acc val: 68.71% | Sem melhora: 48/100 | Tempo: 3.68s
+Época 058/1000 | Loss treino: 0.1913 | Loss val: 1.2155 | Acc treino: 86.37% | Acc val: 68.59% | Sem melhora: 49/100 | Tempo: 3.66s
+Época 059/1000 | Loss treino: 0.1904 | Loss val: 1.1611 | Acc treino: 86.52% | Acc val: 69.12% | Sem melhora: 50/100 | Tempo: 3.76s
+Época 060/1000 | Loss treino: 0.1903 | Loss val: 1.1304 | Acc treino: 86.48% | Acc val: 69.67% | Sem melhora: 51/100 | Tempo: 3.78s
+Época 061/1000 | Loss treino: 0.1886 | Loss val: 1.0816 | Acc treino: 86.61% | Acc val: 71.31% | Sem melhora: 52/100 | Tempo: 3.64s
+Época 062/1000 | Loss treino: 0.1875 | Loss val: 1.2405 | Acc treino: 86.71% | Acc val: 67.86% | Sem melhora: 53/100 | Tempo: 3.76s
+Época 063/1000 | Loss treino: 0.1859 | Loss val: 1.1346 | Acc treino: 86.73% | Acc val: 68.75% | Sem melhora: 54/100 | Tempo: 3.71s
+Época 064/1000 | Loss treino: 0.1851 | Loss val: 1.2251 | Acc treino: 86.80% | Acc val: 68.64% | Sem melhora: 55/100 | Tempo: 3.67s
+Época 065/1000 | Loss treino: 0.1844 | Loss val: 1.1631 | Acc treino: 86.85% | Acc val: 69.54% | Sem melhora: 56/100 | Tempo: 3.73s
+Época 066/1000 | Loss treino: 0.1834 | Loss val: 1.2928 | Acc treino: 86.87% | Acc val: 68.19% | Sem melhora: 57/100 | Tempo: 3.77s
+Época 067/1000 | Loss treino: 0.1826 | Loss val: 1.1442 | Acc treino: 87.02% | Acc val: 71.02% | Sem melhora: 58/100 | Tempo: 3.78s
+Época 068/1000 | Loss treino: 0.1821 | Loss val: 1.2957 | Acc treino: 86.93% | Acc val: 67.08% | Sem melhora: 59/100 | Tempo: 3.64s
+Época 069/1000 | Loss treino: 0.1812 | Loss val: 1.2128 | Acc treino: 87.05% | Acc val: 70.18% | Sem melhora: 60/100 | Tempo: 3.65s
+Época 070/1000 | Loss treino: 0.1799 | Loss val: 1.2204 | Acc treino: 87.21% | Acc val: 68.54% | Sem melhora: 61/100 | Tempo: 3.93s
+Época 071/1000 | Loss treino: 0.1802 | Loss val: 1.1639 | Acc treino: 87.17% | Acc val: 70.09% | Sem melhora: 62/100 | Tempo: 3.76s
+Época 072/1000 | Loss treino: 0.1800 | Loss val: 1.3441 | Acc treino: 87.15% | Acc val: 68.76% | Sem melhora: 63/100 | Tempo: 3.80s
+Época 073/1000 | Loss treino: 0.1772 | Loss val: 1.3012 | Acc treino: 87.30% | Acc val: 68.71% | Sem melhora: 64/100 | Tempo: 3.71s
+Época 074/1000 | Loss treino: 0.1781 | Loss val: 1.2717 | Acc treino: 87.22% | Acc val: 69.14% | Sem melhora: 65/100 | Tempo: 3.84s
+Época 075/1000 | Loss treino: 0.1772 | Loss val: 1.2254 | Acc treino: 87.30% | Acc val: 69.85% | Sem melhora: 66/100 | Tempo: 3.72s
+Época 076/1000 | Loss treino: 0.1757 | Loss val: 1.2629 | Acc treino: 87.40% | Acc val: 69.14% | Sem melhora: 67/100 | Tempo: 3.75s
+Época 077/1000 | Loss treino: 0.1742 | Loss val: 1.2250 | Acc treino: 87.52% | Acc val: 69.85% | Sem melhora: 68/100 | Tempo: 3.70s
+Época 078/1000 | Loss treino: 0.1746 | Loss val: 1.1809 | Acc treino: 87.54% | Acc val: 70.16% | Sem melhora: 69/100 | Tempo: 3.69s
+Época 079/1000 | Loss treino: 0.1740 | Loss val: 1.3505 | Acc treino: 87.55% | Acc val: 68.40% | Sem melhora: 70/100 | Tempo: 3.72s
+Época 080/1000 | Loss treino: 0.1738 | Loss val: 1.3064 | Acc treino: 87.60% | Acc val: 68.85% | Sem melhora: 71/100 | Tempo: 3.73s
+Época 081/1000 | Loss treino: 0.1732 | Loss val: 1.2272 | Acc treino: 87.59% | Acc val: 70.71% | Sem melhora: 72/100 | Tempo: 3.67s
+Época 082/1000 | Loss treino: 0.1721 | Loss val: 1.2025 | Acc treino: 87.77% | Acc val: 70.79% | Sem melhora: 73/100 | Tempo: 3.79s
+Época 083/1000 | Loss treino: 0.1718 | Loss val: 1.3428 | Acc treino: 87.77% | Acc val: 69.37% | Sem melhora: 74/100 | Tempo: 3.69s
+Época 084/1000 | Loss treino: 0.1706 | Loss val: 1.2242 | Acc treino: 87.74% | Acc val: 70.26% | Sem melhora: 75/100 | Tempo: 3.72s
+Época 085/1000 | Loss treino: 0.1704 | Loss val: 1.4204 | Acc treino: 87.80% | Acc val: 66.93% | Sem melhora: 76/100 | Tempo: 3.71s
+Época 086/1000 | Loss treino: 0.1701 | Loss val: 1.2895 | Acc treino: 87.82% | Acc val: 68.63% | Sem melhora: 77/100 | Tempo: 3.72s
+Época 087/1000 | Loss treino: 0.1691 | Loss val: 1.2955 | Acc treino: 87.89% | Acc val: 69.93% | Sem melhora: 78/100 | Tempo: 3.81s
+Época 088/1000 | Loss treino: 0.1671 | Loss val: 1.3889 | Acc treino: 88.04% | Acc val: 67.15% | Sem melhora: 79/100 | Tempo: 3.77s
+Época 089/1000 | Loss treino: 0.1674 | Loss val: 1.3519 | Acc treino: 87.92% | Acc val: 69.92% | Sem melhora: 80/100 | Tempo: 3.72s
+Época 090/1000 | Loss treino: 0.1667 | Loss val: 1.4735 | Acc treino: 87.96% | Acc val: 66.87% | Sem melhora: 81/100 | Tempo: 3.77s
+Época 091/1000 | Loss treino: 0.1662 | Loss val: 1.4544 | Acc treino: 88.12% | Acc val: 67.41% | Sem melhora: 82/100 | Tempo: 3.70s
+Época 092/1000 | Loss treino: 0.1660 | Loss val: 1.5547 | Acc treino: 88.05% | Acc val: 67.19% | Sem melhora: 83/100 | Tempo: 3.62s
+Época 093/1000 | Loss treino: 0.1665 | Loss val: 1.3447 | Acc treino: 88.03% | Acc val: 69.69% | Sem melhora: 84/100 | Tempo: 3.69s
+Época 094/1000 | Loss treino: 0.1638 | Loss val: 1.4102 | Acc treino: 88.33% | Acc val: 69.26% | Sem melhora: 85/100 | Tempo: 3.68s
+Época 095/1000 | Loss treino: 0.1646 | Loss val: 1.3957 | Acc treino: 88.24% | Acc val: 69.20% | Sem melhora: 86/100 | Tempo: 3.67s
+Época 096/1000 | Loss treino: 0.1646 | Loss val: 1.4907 | Acc treino: 88.23% | Acc val: 68.94% | Sem melhora: 87/100 | Tempo: 3.75s
+Época 097/1000 | Loss treino: 0.1639 | Loss val: 1.3973 | Acc treino: 88.26% | Acc val: 69.10% | Sem melhora: 88/100 | Tempo: 3.76s
+Época 098/1000 | Loss treino: 0.1630 | Loss val: 1.4031 | Acc treino: 88.33% | Acc val: 69.90% | Sem melhora: 89/100 | Tempo: 3.71s
+Época 099/1000 | Loss treino: 0.1632 | Loss val: 1.4826 | Acc treino: 88.30% | Acc val: 68.59% | Sem melhora: 90/100 | Tempo: 3.76s
+Época 100/1000 | Loss treino: 0.1629 | Loss val: 1.4371 | Acc treino: 88.46% | Acc val: 69.43% | Sem melhora: 91/100 | Tempo: 3.77s
+Época 101/1000 | Loss treino: 0.1609 | Loss val: 1.4709 | Acc treino: 88.47% | Acc val: 68.54% | Sem melhora: 92/100 | Tempo: 3.74s
+Época 102/1000 | Loss treino: 0.1618 | Loss val: 1.4830 | Acc treino: 88.40% | Acc val: 67.45% | Sem melhora: 93/100 | Tempo: 3.73s
+Época 103/1000 | Loss treino: 0.1606 | Loss val: 1.5453 | Acc treino: 88.45% | Acc val: 67.68% | Sem melhora: 94/100 | Tempo: 3.79s
+Época 104/1000 | Loss treino: 0.1609 | Loss val: 1.4488 | Acc treino: 88.44% | Acc val: 68.72% | Sem melhora: 95/100 | Tempo: 3.72s
+Época 105/1000 | Loss treino: 0.1595 | Loss val: 1.4095 | Acc treino: 88.57% | Acc val: 69.97% | Sem melhora: 96/100 | Tempo: 3.68s
+Época 106/1000 | Loss treino: 0.1588 | Loss val: 1.3921 | Acc treino: 88.64% | Acc val: 69.48% | Sem melhora: 97/100 | Tempo: 3.77s
+Época 107/1000 | Loss treino: 0.1595 | Loss val: 1.5620 | Acc treino: 88.56% | Acc val: 67.29% | Sem melhora: 98/100 | Tempo: 3.90s
+Época 108/1000 | Loss treino: 0.1592 | Loss val: 1.4575 | Acc treino: 88.57% | Acc val: 68.71% | Sem melhora: 99/100 | Tempo: 3.68s
+Época 109/1000 | Loss treino: 0.1576 | Loss val: 1.6233 | Acc treino: 88.71% | Acc val: 66.45% | Sem melhora: 100/100 | Tempo: 3.69s
+
+
+EARLY STOPPING: 100 épocas consecutivas sem melhora no loss de validação.
+
+
+======================================================================
+ACURÁCIA POR CLASSE - VALIDAÇÃO - MELHOR MODELO
+======================================================================
+A: 98.16% (5219/5317)
+B: 96.50% (1021/1058)
+C: 83.87% (473/564)
+D: 41.35% (399/965)
+E: 37.95% (518/1365)
+F: 58.54% (48/82)
+G: 79.49% (535/673)
+H: 59.71% (163/273)
+I: 90.74% (2586/2850)
+J: 86.43% (172/199)
+K: 96.88% (279/288)
+L: 98.03% (1539/1570)
+M: 92.66% (1174/1267)
+N: 94.32% (1261/1337)
+O: 55.30% (939/1698)
+P: 76.47% (247/323)
+Q: 100.00% (323/323)
+R: 76.33% (1103/1445)
+S: 95.25% (321/337)
+T: 85.56% (889/1039)
+U: 88.53% (1405/1587)
+V: 5.22% (14/268)
+W: 61.21% (142/232)
+X: 1.20% (3/250)
+Y: 57.93% (230/397)
+Z: 70.90% (475/670)
+*: 45.63% (6593/14449)
+
+
+================================================================================
+TESTE FINAL EM: LIMPO
+================================================================================
+Pessoa C: 258 vídeos
+Vídeos carregados: 258
+Frames utilizados: 26098
+Alinhamento absoluto: 258 vídeos
+Alinhamento relativo: 0 vídeos
+Alinhamento por deslocamento estimado: 0 vídeos
+Labels sem vetor: 44
+Vetores sem label: 0
+
+
+======================================================================
+ACURÁCIA POR CLASSE - TESTE LIMPO
+======================================================================
+A: 86.20% (4699/5451)
+B: 98.15% (955/973)
+C: 97.25% (425/437)
+D: 77.87% (637/818)
+E: 96.57% (1462/1514)
+F: 98.50% (131/133)
+G: 73.87% (475/643)
+H: 52.84% (158/299)
+I: 98.37% (2347/2386)
+J: 25.42% (30/118)
+K: 42.81% (119/278)
+L: 96.04% (1965/2046)
+M: 96.84% (1105/1141)
+N: 96.13% (1392/1448)
+O: 96.46% (1851/1919)
+P: 69.78% (187/268)
+Q: 93.02% (333/358)
+R: 40.80% (559/1370)
+S: 82.25% (292/355)
+T: 96.68% (786/813)
+U: 97.15% (1430/1472)
+V: 85.58% (178/208)
+W: 6.54% (17/260)
+X: 96.06% (244/254)
+Y: 66.59% (303/455)
+Z: 61.97% (422/681)
+*: N/A (0/0)
+
+
+Loss teste: 0.4848
+Acurácia geral teste: 86.22%
+
+
+================================================================================
+TESTE FINAL EM: COM_RUIDO
+================================================================================
+Pessoa C: 258 vídeos
+AVISO: sem deslocamento confiável, vídeo ignorado: C/Portugal/pessoa3video1-16
+AVISO: sem deslocamento confiável, vídeo ignorado: C/Tokyo/pessoa3video10-20
+AVISO: sem deslocamento confiável, vídeo ignorado: C/Yuri/pessoa3video7-25
+AVISO: sem deslocamento confiável, vídeo ignorado: C/Zimbabwe/pessoa3video8-26
+Vídeos carregados: 254
+Frames utilizados: 40280
+Alinhamento absoluto: 0 vídeos
+Alinhamento relativo: 0 vídeos
+Alinhamento por deslocamento estimado: 254 vídeos
+Labels sem vetor: 173
+Vetores sem label: 6413
+
+
+======================================================================
+ACURÁCIA POR CLASSE - TESTE COM_RUIDO
+======================================================================
+A: 86.06% (4681/5439)
+B: 99.58% (957/961)
+C: 97.49% (427/438)
+D: 76.33% (629/824)
+E: 96.55% (1454/1506)
+F: 100.00% (133/133)
+G: 72.73% (456/627)
+H: 53.85% (161/299)
+I: 98.77% (2330/2359)
+J: 23.73% (28/118)
+K: 43.80% (120/274)
+L: 96.09% (1944/2023)
+M: 96.02% (1085/1130)
+N: 97.93% (1418/1448)
+O: 96.82% (1829/1889)
+P: 66.67% (162/243)
+Q: 91.34% (327/358)
+R: 41.88% (567/1354)
+S: 81.41% (289/355)
+T: 97.47% (772/792)
+U: 98.40% (1414/1437)
+V: 83.17% (173/208)
+W: 0.42% (1/239)
+X: 98.03% (249/254)
+Y: 66.28% (289/436)
+Z: 63.40% (421/664)
+*: 50.08% (7247/14472)
+
+
+Loss teste: 0.6951
+Acurácia geral teste: 73.39%
+
+
+================================================================================
+RESUMO FINAL - MLP - FOLD 06 - COM_RUIDO
+================================================================================
+Arquitetura: 63 -> 256 -> 256 -> 27
+Parâmetros treináveis: 89,115
+Melhor época: 9
+Época final: 109
+Menor loss de validação: 0.833736
+Acurácia da validação no melhor modelo: 68.76%
+Tempo de treinamento: 399.55 segundos
+Tempo total: 405.60 segundos
+
+
+Teste limpo:
+  Loss: 0.4848
+  Acurácia geral: 86.22%
+
+
+Teste com_ruido:
+  Loss: 0.6951
+  Acurácia geral: 73.39%
+
+Modelo salvo em:
+C:\Users\luis\Documents\TG\Teste trabalho 8\resultados_mlp\modelos\com_ruido\fold_06_BD_A_C_treino_com_ruido.pth
+
+Gráficos salvos em:
+C:\Users\luis\Documents\TG\Teste trabalho 8\resultados_mlp\graficos\com_ruido\fold_06
+
+Métricas salvas em:
+C:\Users\luis\Documents\TG\Teste trabalho 8\resultados_mlp\metricas\com_ruido\fold_06

@@ -1,0 +1,3 @@
+fold,arquitetura,tipo_treino,tipo_teste,treino_pessoas,validacao,teste_pessoa,hidden_size,num_layers,batch_size,numero_parametros,videos_treino,frames_treino,videos_validacao,melhor_epoca,epoca_final,menor_loss_validacao,acc_validacao_melhor_modelo,videos_teste,frames_teste,loss_teste,acc_teste,tempo_treinamento_segundos,tempo_total_segundos
+3,LSTM_unidirecional,com_ruido,limpo,BC,A,D,128,1,8,102299,511,66123,238,72,372,0.8322173198064168,0.7005339734482927,259,30239,1.323749469988274,0.6636462845993585,649.3291968000121,654.4219611000153
+3,LSTM_unidirecional,com_ruido,com_ruido,BC,A,D,128,1,8,102299,511,66123,238,72,372,0.8322173198064168,0.7005339734482927,256,45595,0.8541097929701209,0.6959096392148262,649.3291968000121,654.4219611000153

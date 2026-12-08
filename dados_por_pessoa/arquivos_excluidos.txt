@@ -1,0 +1,29 @@
+Arquivos excluídos da versão descontaminada
+==========================================
+
+dados_por_pessoa/com_ruido/A/Fernando/pessoa1video1-06.csv
+dados_por_pessoa/com_ruido/A/Fernando/pessoa1video1-06.txt
+dados_por_pessoa/com_ruido/A/Fernando/pessoa1video10-06.csv
+dados_por_pessoa/com_ruido/A/Fernando/pessoa1video10-06.txt
+dados_por_pessoa/com_ruido/A/Fernando/pessoa1video2-06.csv
+dados_por_pessoa/com_ruido/A/Fernando/pessoa1video2-06.txt
+dados_por_pessoa/com_ruido/A/Jacarta/pessoa1video9-10.csv
+dados_por_pessoa/com_ruido/A/Jacarta/pessoa1video9-10.txt
+dados_por_pessoa/com_ruido/A/Tokyo/pessoa1video1-20.csv
+dados_por_pessoa/com_ruido/A/Tokyo/pessoa1video1-20.txt
+dados_por_pessoa/com_ruido/A/Tokyo/pessoa1video10-20.csv
+dados_por_pessoa/com_ruido/A/Tokyo/pessoa1video10-20.txt
+dados_por_pessoa/com_ruido/B/Jacarta/pessoa2video8-10.csv
+dados_por_pessoa/com_ruido/B/Jacarta/pessoa2video8-10.txt
+dados_por_pessoa/com_ruido/C/Jacarta/pessoa3video5-10.csv
+dados_por_pessoa/com_ruido/C/Jacarta/pessoa3video5-10.txt
+dados_por_pessoa/limpo/A/Fernando/pessoa1video1-06.csv
+dados_por_pessoa/limpo/A/Fernando/pessoa1video1-06.txt
+dados_por_pessoa/limpo/A/Fernando/pessoa1video10-06.csv
+dados_por_pessoa/limpo/A/Fernando/pessoa1video10-06.txt
+dados_por_pessoa/limpo/A/Jacarta/pessoa1video9-10.csv
+dados_por_pessoa/limpo/A/Jacarta/pessoa1video9-10.txt
+dados_por_pessoa/limpo/C/Jacarta/pessoa3video5-10.csv
+dados_por_pessoa/limpo/C/Jacarta/pessoa3video5-10.txt
+
+Total: 24 arquivos

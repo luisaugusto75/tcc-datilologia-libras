@@ -1,0 +1,1 @@
+Estou lhe enviando uma lista com nomes próprios, de pessoas e lugares, que contém letras erradas e repetidas. Para cada palavra da lista, escreva a palavra que mais se aproxima da palavra correta. Responda uma palavra por linha:

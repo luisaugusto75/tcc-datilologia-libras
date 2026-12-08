@@ -1,0 +1,3 @@
+fold,arquitetura,tipo_treino,tipo_teste,treino_pessoas,validacao,teste_pessoa,hidden_size,batch_size,numero_parametros,frames_treino,frames_validacao,melhor_epoca,epoca_final,menor_loss_validacao,acc_validacao_melhor_modelo,frames_teste,loss_teste,acc_teste,tempo_treinamento_segundos,tempo_total_segundos
+4,MLP,limpo,limpo,AB,D,C,256,32,89115,45645,30239,30,130,0.7442145756715933,0.8978471510301267,26098,0.3882994120448127,0.9173883056172887,310.9604471999919,323.8251123999944
+4,MLP,limpo,com_ruido,AB,D,C,256,32,89115,45645,30239,30,130,0.7442145756715933,0.8978471510301267,40280,11.67750230489114,0.5900943396226415,310.9604471999919,323.8251123999944

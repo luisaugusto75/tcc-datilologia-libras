@@ -1,0 +1,9 @@
+# Necessário para treinar, avaliar e fazer a inferência (mlp.py, lstm.py, inferencia.py)
+torch
+numpy
+pandas
+matplotlib
+
+# Necessário apenas para extrair os vetores dos vídeos (extrair_vetores_todos.py)
+opencv-python
+mediapipe
